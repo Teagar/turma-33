@@ -1,0 +1,33 @@
+-- Exercício 05 — Chegou todo mundo
+-- Nível 2 — Básico
+--
+-- Enunciado:
+-- Cadastre estes 5 pets com UM INSERT só:
+--   nome    | espécie  | raça       | nascimento | peso
+--   Mel     | gato     | Siamês     | 14/02/2021 | 4,2 kg
+--   Paçoca  | cachorro | (não sabe) | 01/08/2022 | 12,8 kg
+--   Nemo    | peixe    | Palhaço    | 20/01/2024 | 50 g
+--   Luna    | gato     | Persa      | 30/11/2020 | 5,1 kg
+--   Bidu    | cachorro | Poodle     | 03/03/2023 | 7,4 kg
+-- Depois, num SEGUNDO INSERT, cadastre o Piu, um pássaro, de quem só se sabe
+-- o nome e a espécie. Mostre todos os pets.
+--
+-- Saída esperada:
+-- +----+--------+----------+----------+------------+--------+
+-- | id | nome   | especie  | raca     | nascimento | peso_g |
+-- +----+--------+----------+----------+------------+--------+
+-- |  1 | Thor   | cachorro | Labrador | 2019-05-10 |  32500 |
+-- |  2 | Mel    | gato     | Siamês   | 2021-02-14 |   4200 |
+-- |  3 | Paçoca | cachorro | NULL     | 2022-08-01 |  12800 |
+-- |  4 | Nemo   | peixe    | Palhaço  | 2024-01-20 |     50 |
+-- |  5 | Luna   | gato     | Persa    | 2020-11-30 |   5100 |
+-- |  6 | Bidu   | cachorro | Poodle   | 2023-03-03 |   7400 |
+-- |  7 | Piu    | pássaro  | NULL     | NULL       |   NULL |
+-- +----+--------+----------+----------+------------+--------+
+--
+-- Dica:
+-- Para a raça da Paçoca, escreva NULL sem aspas. Para o Piu, coloque só as colunas que você tem.
+
+USE petshop;
+
+-- Escreva o seu código aqui

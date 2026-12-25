@@ -1,0 +1,38 @@
+-- Exercício 09 — Em ordem
+-- Nível 3 — Intermediário
+--
+-- Enunciado:
+-- Faça duas consultas:
+-- 1. nome e peso de todos os pets, do MAIS PESADO para o MAIS LEVE;
+-- 2. nome e nascimento de todos os pets, do MAIS VELHO para o MAIS NOVO.
+--
+-- Saída esperada:
+-- +--------+--------+
+-- | nome   | peso_g |
+-- +--------+--------+
+-- | Thor   |  32500 |
+-- | Paçoca |  12800 |
+-- | Bidu   |   7400 |
+-- | Luna   |   5100 |
+-- | Mel    |   4200 |
+-- | Nemo   |     50 |
+-- | Piu    |   NULL |
+-- +--------+--------+
+-- +--------+------------+
+-- | nome   | nascimento |
+-- +--------+------------+
+-- | Piu    | NULL       |
+-- | Thor   | 2019-05-10 |
+-- | Luna   | 2020-11-30 |
+-- | Mel    | 2021-02-14 |
+-- | Paçoca | 2022-08-01 |
+-- | Bidu   | 2023-03-03 |
+-- | Nemo   | 2024-01-20 |
+-- +--------+------------+
+--
+-- Pergunta (responda num comentário aqui embaixo):
+-- O Piu aparece no FIM da primeira e no COMEÇO da segunda. Por quê?
+
+USE petshop;
+
+-- Escreva o seu código aqui

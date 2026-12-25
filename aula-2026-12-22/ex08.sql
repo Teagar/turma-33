@@ -1,0 +1,37 @@
+-- Exercício 08 — Pesos, datas e quem não tem raça
+-- Nível 3 — Intermediário
+--
+-- Enunciado:
+-- Faça três consultas:
+-- 1. nome e peso dos pets com MAIS DE 10 kg;
+-- 2. nome e nascimento dos pets nascidos DE 2022 PARA CÁ;
+-- 3. nome e espécie dos pets SEM RAÇA cadastrada.
+--
+-- Saída esperada:
+-- +--------+--------+
+-- | nome   | peso_g |
+-- +--------+--------+
+-- | Thor   |  32500 |
+-- | Paçoca |  12800 |
+-- +--------+--------+
+-- +--------+------------+
+-- | nome   | nascimento |
+-- +--------+------------+
+-- | Paçoca | 2022-08-01 |
+-- | Nemo   | 2024-01-20 |
+-- | Bidu   | 2023-03-03 |
+-- +--------+------------+
+-- +--------+----------+
+-- | nome   | especie  |
+-- +--------+----------+
+-- | Paçoca | cachorro |
+-- | Piu    | pássaro  |
+-- +--------+----------+
+--
+-- Dica:
+-- O peso está em gramas: 10 kg = 10000. O > funciona igual ao do JavaScript.
+-- Experimente a terceira com = NULL antes. O que acontece?
+
+USE petshop;
+
+-- Escreva o seu código aqui

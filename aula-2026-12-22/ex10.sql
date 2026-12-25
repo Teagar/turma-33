@@ -1,0 +1,48 @@
+-- Exercício 10 — O balcão do pet shop (desafio)
+-- Nível 3 — Intermediário
+--
+-- Enunciado:
+-- Um cliente chega no balcão com 4 perguntas. Responda cada uma com UMA consulta:
+-- 1. "Quais serviços custam até R$ 60? Do mais barato para o mais caro." (nome e preço)
+-- 2. "Qual serviço demora mais?" Mostre todos, do mais demorado para o mais
+--    rápido: a resposta é o primeiro da lista. (nome e duração)
+-- 3. "Qual serviço não tem duração definida?" (nome e preço)
+-- 4. "Quais gatos vocês atendem? Do mais velho para o mais novo." (nome e nascimento)
+--
+-- Saída esperada:
+-- +---------------+-------+
+-- | nome          | preco |
+-- +---------------+-------+
+-- | Corte de unha |    25 |
+-- | Hidratação    |    45 |
+-- | Banho         |    50 |
+-- +---------------+-------+
+-- +---------------+-------------+
+-- | nome          | duracao_min |
+-- +---------------+-------------+
+-- | Banho e tosa  |         150 |
+-- | Tosa          |          90 |
+-- | Banho         |          60 |
+-- | Hidratação    |          40 |
+-- | Consulta      |          30 |
+-- | Vacina        |          15 |
+-- | Corte de unha |        NULL |
+-- +---------------+-------------+
+-- +---------------+-------+
+-- | nome          | preco |
+-- +---------------+-------+
+-- | Corte de unha |    25 |
+-- +---------------+-------+
+-- +------+------------+
+-- | nome | nascimento |
+-- +------+------------+
+-- | Luna | 2020-11-30 |
+-- | Mel  | 2021-02-14 |
+-- +------+------------+
+--
+-- Dica:
+-- Quando tem WHERE e ORDER BY juntos, o WHERE vem primeiro. O <= é o mesmo do JavaScript.
+
+USE petshop;
+
+-- Escreva o seu código aqui

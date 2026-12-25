@@ -1,0 +1,15 @@
+-- Exercício 01 — Abrindo o pet shop
+-- Nível 1 — Iniciante
+--
+-- Enunciado:
+-- Crie o banco (o esquema) petshop do jeito da aula:
+-- primeiro apague se ele já existir, depois crie e entre nele.
+--
+-- Saída esperada:
+-- No Output, 3 linhas com ✓ verde. No painel SCHEMAS, à esquerda,
+-- clique no 🔄: o petshop aparece na lista.
+--
+-- Dica:
+-- São 3 linhas, todas terminando em ;
+
+-- Escreva o seu código aqui

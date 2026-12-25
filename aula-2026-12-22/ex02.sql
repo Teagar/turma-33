@@ -1,0 +1,34 @@
+-- Exercício 02 — A tabela de pets
+-- Nível 1 — Iniciante
+--
+-- Enunciado:
+-- Crie a tabela pets com:
+-- - id: inteiro, automático, chave primária;
+-- - nome: texto de até 50 letras, obrigatório;
+-- - especie: texto de até 20 letras, obrigatório;
+-- - raca: texto de até 50 letras (pode ficar vazio);
+-- - nascimento: data;
+-- - peso_g: o peso em GRAMAS, número inteiro.
+-- No fim, mostre a "planta" da tabela.
+--
+-- Por que em gramas? Porque por enquanto só vimos número inteiro (INT).
+-- 1 kg = 1000 g. Então 4,2 kg viram 4200.
+--
+-- Saída esperada:
+-- +------------+-------------+------+-----+---------+----------------+
+-- | Field      | Type        | Null | Key | Default | Extra          |
+-- +------------+-------------+------+-----+---------+----------------+
+-- | id         | int         | NO   | PRI | NULL    | auto_increment |
+-- | nome       | varchar(50) | NO   |     | NULL    |                |
+-- | especie    | varchar(20) | NO   |     | NULL    |                |
+-- | raca       | varchar(50) | YES  |     | NULL    |                |
+-- | nascimento | date        | YES  |     | NULL    |                |
+-- | peso_g     | int         | YES  |     | NULL    |                |
+-- +------------+-------------+------+-----+---------+----------------+
+--
+-- Dica:
+-- O arquivo começa com USE petshop; (cada aba nova precisa do USE).
+
+USE petshop;
+
+-- Escreva o seu código aqui

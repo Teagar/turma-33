@@ -1,0 +1,55 @@
+-- Exercício 12 — Caça ao erro: quem sai e quem muda
+-- Nível 3 — Intermediário
+--
+-- Enunciado:
+-- O código abaixo tem 3 erros. A ideia era:
+-- - a Vacina passar a custar R$ 95;
+-- - o Nemo ir embora (foi para um aquário);
+-- - o Bidu ir embora (a família se mudou).
+-- Rode, leia cada mensagem e corrija PELO ID. Depois cadastre a Pipoca:
+-- hamster, nascida em 05/10/2025, 120 g, sem raça. Mostre todos os pets e os
+-- serviços do mais caro para o mais barato.
+--
+-- As mensagens que vão aparecer no Output, uma de cada vez
+-- (o Workbench para no primeiro erro: corrija e execute de novo):
+-- Error Code: 1175. You are using safe update mode and you tried to update a table without a WHERE that uses a KEY column. To disable safe mode, toggle the option in Preferences -> SQL Editor and reconnect.
+-- Error Code: 1175. You are using safe update mode and you tried to update a table without a WHERE that uses a KEY column. To disable safe mode, toggle the option in Preferences -> SQL Editor and reconnect.
+-- Error Code: 1064. You have an error in your SQL syntax; ... near 'WHERE id = 6' at line 1
+--
+-- Saída esperada no final:
+-- +----+--------+----------+-----------+------------+--------+
+-- | id | nome   | especie  | raca      | nascimento | peso_g |
+-- +----+--------+----------+-----------+------------+--------+
+-- |  1 | Thor   | cachorro | Labrador  | 2019-05-10 |  30800 |
+-- |  2 | Mel    | gato     | Siamês    | 2021-02-14 |   4200 |
+-- |  3 | Paçoca | cachorro | Vira-lata | 2022-08-01 |  12800 |
+-- |  5 | Luna   | gato     | Persa     | 2020-11-30 |   5100 |
+-- |  7 | Piu    | pássaro  | NULL      | 2025-06-01 |     30 |
+-- |  8 | Pipoca | hamster  | NULL      | 2025-10-05 |    120 |
+-- +----+--------+----------+-----------+------------+--------+
+-- +---------------+-------+
+-- | nome          | preco |
+-- +---------------+-------+
+-- | Consulta      |   120 |
+-- | Banho e tosa  |   110 |
+-- | Vacina        |    95 |
+-- | Tosa          |    70 |
+-- | Banho         |    50 |
+-- | Hidratação    |    45 |
+-- | Corte de unha |    25 |
+-- +---------------+-------+
+--
+-- Atenção:
+-- O seu NÃO deu o 1175 e mudou o preço de todos os serviços? O Safe Updates
+-- está desligado (ou você não está no Workbench). Rode a lista de novo a partir do
+-- ex01.sql e ligue o Safe Updates em Edit > Preferences > SQL Editor.
+--
+-- Dica:
+-- O 1175 não é defeito: é o Workbench impedindo um UPDATE/DELETE que pegaria
+-- MAIS DE UM registro. Qual é o id da Vacina? E o do Nemo?
+-- Repare no id da Pipoca: por que não é o 4?
+
+USE petshop;
+UPDATE servicos SET preco = 95;
+DELETE FROM pets WHERE especie = 'peixe';
+DELETE pets WHERE id = 6;

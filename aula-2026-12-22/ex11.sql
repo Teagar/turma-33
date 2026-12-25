@@ -1,0 +1,48 @@
+-- Exercício 11 — Atualizando as fichas
+-- Nível 3 — Intermediário
+--
+-- Enunciado:
+-- Algumas fichas mudaram. Faça tudo PELO ID, como na aula:
+-- 1. descubra o id do pet que está SEM DATA DE NASCIMENTO (com um SELECT);
+-- 2. esse pet nasceu em 01/06/2025 e pesa 30 g: atualize os dois num UPDATE só;
+-- 3. a Paçoca fez exame: a raça dela é Vira-lata;
+-- 4. o Thor emagreceu: agora pesa 30,8 kg;
+-- 5. o serviço Corte de unha agora tem duração de 20 minutos;
+-- 6. mostre todos os pets e todos os serviços.
+--
+-- Saída esperada:
+-- +----+------+
+-- | id | nome |
+-- +----+------+
+-- |  7 | Piu  |
+-- +----+------+
+-- +----+--------+----------+-----------+------------+--------+
+-- | id | nome   | especie  | raca      | nascimento | peso_g |
+-- +----+--------+----------+-----------+------------+--------+
+-- |  1 | Thor   | cachorro | Labrador  | 2019-05-10 |  30800 |
+-- |  2 | Mel    | gato     | Siamês    | 2021-02-14 |   4200 |
+-- |  3 | Paçoca | cachorro | Vira-lata | 2022-08-01 |  12800 |
+-- |  4 | Nemo   | peixe    | Palhaço   | 2024-01-20 |     50 |
+-- |  5 | Luna   | gato     | Persa     | 2020-11-30 |   5100 |
+-- |  6 | Bidu   | cachorro | Poodle    | 2023-03-03 |   7400 |
+-- |  7 | Piu    | pássaro  | NULL      | 2025-06-01 |     30 |
+-- +----+--------+----------+-----------+------------+--------+
+-- +----+---------------+-------+-------------+
+-- | id | nome          | preco | duracao_min |
+-- +----+---------------+-------+-------------+
+-- |  1 | Banho         |    50 |          60 |
+-- |  2 | Tosa          |    70 |          90 |
+-- |  3 | Corte de unha |    25 |          20 |
+-- |  4 | Consulta      |   120 |          30 |
+-- |  5 | Banho e tosa  |   110 |         150 |
+-- |  6 | Hidratação    |    45 |          40 |
+-- |  7 | Vacina        |    90 |          15 |
+-- +----+---------------+-------+-------------+
+--
+-- Dica:
+-- Para mudar duas colunas de uma vez, separe com VÍRGULA no SET.
+-- No Output, cada UPDATE tem que mostrar "1 row(s) affected". Se aparecer 0, o id está errado.
+
+USE petshop;
+
+-- Escreva o seu código aqui
